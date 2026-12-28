@@ -1,0 +1,42 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+# User datasets and uploads
+datasets/raw/
+datasets/processed/
+
+# Generated artifacts
+experiments/
+models/
+reports/
+
+# Temporary files
+*.tmp
+requirements-full-backup.txt
+/datasets/
